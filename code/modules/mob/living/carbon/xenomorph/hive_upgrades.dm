@@ -294,14 +294,6 @@ GLOBAL_LIST_INIT(tier_to_primo_upgrade, list(
 			to_chat(buyer, span_xenowarning("We need open space to allow this structure to bombard enemies!"))
 		return FALSE
 
-/datum/hive_upgrade/building/acid_maw
-	name = "Acid Maw"
-	desc = "Constructs an acid maw that allows the hive to unleash its most devastating bombardments from any location. This structure's acid is strong enough to eat through any ceiling above it, but it requires ten minutes to prepare each shot."
-	psypoint_cost = 1200
-	icon = "maw"
-	gamemode_flags = ABILITY_NUCLEARWAR
-	building_type = /obj/structure/xeno/acid_maw
-
 /datum/hive_upgrade/building/acid_maw/can_buy(mob/living/carbon/xenomorph/buyer, silent = TRUE)
 	. = ..()
 	if(!.)
